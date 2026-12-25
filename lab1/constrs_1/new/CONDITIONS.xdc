@@ -1,0 +1,8 @@
+set_property PACKAGE_PIN M14 [get_ports {Op1_0[0]}]
+set_property PACKAGE_PIN M15 [get_ports {Op1_1[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {Op1_1[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {Op1_0[0]}]
+set_property PACKAGE_PIN J14 [get_ports {gpio_rtl_0_tri_o[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {gpio_rtl_0_tri_o[0]}]
+set_property PACKAGE_PIN K14 [get_ports {Res_0[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {Res_0[0]}]
